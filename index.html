@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9 Free Gift Icons - Premium Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 80px 0 60px;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 0 0 50px 50px;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .main-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .free-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 8px 25px rgba(238, 90, 82, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        /* Icons Grid */
+        .icons-section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 50px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .icons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .icon-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .icon-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s ease;
+            opacity: 0;
+        }
+
+        .icon-card:hover::before {
+            animation: shimmer 1.5s ease-in-out;
+        }
+
+        .icon-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .icon-display {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 25px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .icon-display img {
+            width: 80%;
+            height: 80%;
+            object-fit: contain;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            background: white;
+            padding: 10px;
+        }
+
+        .icon-card:hover .icon-display {
+            transform: scale(1.05);
+        }
+
+        .icon-card:hover .icon-display img {
+            transform: scale(1.1);
+        }
+
+        .icon-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .icon-description {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .download-btn {
+            background: linear-gradient(45deg, #4facfe, #00f2fe);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .download-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .download-btn:hover::before {
+            left: 100%;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(79, 172, 254, 0.6);
+        }
+
+        /* Color variations for cards */
+        .icon-card:nth-child(1) .icon-display { background: linear-gradient(45deg, #ff9a9e, #fecfef); }
+        .icon-card:nth-child(2) .icon-display { background: linear-gradient(45deg, #a8edea, #fed6e3); }
+        .icon-card:nth-child(3) .icon-display { background: linear-gradient(45deg, #ffecd2, #fcb69f); }
+        .icon-card:nth-child(4) .icon-display { background: linear-gradient(45deg, #ff8a80, #ea80fc); }
+        .icon-card:nth-child(5) .icon-display { background: linear-gradient(45deg, #8fd3f4, #84fab0); }
+        .icon-card:nth-child(6) .icon-display { background: linear-gradient(45deg, #d299c2, #fef9d7); }
+        .icon-card:nth-child(7) .icon-display { background: linear-gradient(45deg, #89f7fe, #66a6ff); }
+        .icon-card:nth-child(8) .icon-display { background: linear-gradient(45deg, #fdbb2d, #22c1c3); }
+        .icon-card:nth-child(9) .icon-display { background: linear-gradient(45deg, #e0c3fc, #9bb5ff); }
+
+        /* Download All Button */
+        .download-all {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .download-all-btn {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+            color: white;
+            border: none;
+            padding: 20px 50px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(238, 90, 82, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .download-all-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(238, 90, 82, 0.6);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes shimmer {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.5rem;
+            }
+            
+            .icons-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .icon-card {
+                padding: 30px 20px;
+            }
+        }
+
+        /* Floating elements */
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape-1 {
+            width: 80px;
+            height: 80px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .shape-2 {
+            width: 60px;
+            height: 60px;
+            top: 20%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+
+        .shape-3 {
+            width: 40px;
+            height: 40px;
+            bottom: 10%;
+            left: 15%;
+            animation-delay: 4s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="main-title">Free Digital Resources</h1>
+                <p class="subtitle">Amazing collection of free courses, products & services</p>
+                <div class="free-badge">100% Free Access</div>
+            </div>
+        </header>
+
+        <section class="icons-section">
+            <h2 class="section-title">Get Your Free Resources</h2>
+            
+            <div class="icons-grid">
+                <div class="icon-card" onclick="downloadIcon(1)">
+                    <div class="icon-display">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Udemy_logo.svg/512px-Udemy_logo.svg.png" alt="Udemy Logo" />
+                    </div>
+                    <h3 class="icon-name">Free Udemy Courses</h3>
+                    <p class="icon-description">Access premium Udemy courses absolutely free - programming, design, business & more</p>
+                    <a href="https://pagelocked.org/cl/i/rndxml" class="download-btn">Get Courses</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(2)">
+                    <div class="icon-display">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3659/3659958.png" alt="Digital Products" />
+                    </div>
+                    <h3 class="icon-name">Free Digital Products</h3>
+                    <p class="icon-description">High-quality digital products, templates, and resources for your projects</p>
+                    <a href="https://pagelocked.org/cl/i/d2qxdw" class="download-btn">Download Now</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(3)">
+                    <div class="icon-display">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3389/3389081.png" alt="E-books" />
+                    </div>
+                    <h3 class="icon-name">Free eBooks</h3>
+                    <p class="icon-description">Premium eBooks collection covering technology, business, and personal development</p>
+                    <a href="https://applocked.org/cl/i/kr7k98" class="download-btn">Read Now</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(4)">
+                    <div class="icon-display">
+                        <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" alt="T-shirt Design" />
+                    </div>
+                    <h3 class="icon-name">Free T-Shirt Designs</h3>
+                    <p class="icon-description">Creative and trendy t-shirt designs ready for print and commercial use</p>
+                    <a href="https://applocked.org/cl/i/n62v8n" class="download-btn">Get Designs</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(5)">
+                    <div class="icon-display">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3281/3281289.png" alt="Design Bundle" />
+                    </div>
+                    <h3 class="icon-name">Free Design Bundle</h3>
+                    <p class="icon-description">Complete design bundle with fonts, graphics, templates and creative assets</p>
+                    <a href="https://lockverify.org/cl/i/27x5p6" class="download-btn">Download Bundle</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(6)">
+                    <div class="icon-display">
+                        <img src="https://static.vecteezy.com/system/resources/previews/038/600/559/non_2x/microsoft-365-logo-microsoft-365-editorial-logo-transparent-illustration-white-background-eps-10-free-vector.jpg" alt="Office Suite" />
+                    </div>
+                    <h3 class="icon-name">Free Office Suite</h3>
+                    <p class="icon-description">Complete office suite alternative - Word, Excel, PowerPoint compatible</p>
+                    <a href="https://lockedapp.org/cl/i/9vqpnw" class="download-btn">Install Now</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(7)">
+                    <div class="icon-display">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/512px-Steam_icon_logo.svg.png" alt="Steam Logo" />
+                    </div>
+                    <h3 class="icon-name">Free Steam Cloud Gaming</h3>
+                    <p class="icon-description">Play your Steam games anywhere with free cloud gaming service</p>
+                    <a href="https://applocked.org/cl/i/xpvrnj" class="download-btn">Play Now</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(8)">
+                    <div class="icon-display">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Xbox_one_logo.svg/512px-Xbox_one_logo.svg.png" alt="Xbox Logo" />
+                    </div>
+                    <h3 class="icon-name">Free Xbox Cloud Gaming</h3>
+                    <p class="icon-description">Access Xbox Game Pass games instantly through cloud gaming</p>
+                    <a href="https://lockverify.org/cl/i/j78rlj" class="download-btn">Start Gaming</a>
+                </div>
+
+                <div class="icon-card" onclick="downloadIcon(9)">
+                    <div class="icon-display">
+                        <img src="https://cdn-icons-png.flaticon.com/512/726/726496.png" alt="Discount Coupons" />
+                    </div>
+                    <h3 class="icon-name">Exclusive Coupons</h3>
+                    <p class="icon-description">Money-saving coupons and discount codes for popular online stores</p>
+                    <a href="https://pagelocked.org/cl/i/5neg1k" class="download-btn">Get Coupons</a>
+                </div>
+            </div>
+
+            <div class="download-all">
+                <a href="#" class="download-all-btn" onclick="downloadAll()">Access All Resources</a>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function downloadIcon(iconNumber) {
+            // Simulate download with visual feedback
+            const card = event.target.closest('.icon-card');
+            card.style.transform = 'scale(0.95)';
+            
+            const resourceNames = [
+                'Free Udemy Courses',
+                'Digital Products',
+                'Free eBooks',
+                'T-Shirt Designs',
+                'Design Bundle',
+                'Office Suite',
+                'Steam Cloud Gaming',
+                'Xbox Cloud Gaming',
+                'Exclusive Coupons'
+            ];
+            
+            setTimeout(() => {
+                card.style.transform = '';
+                alert(`تم الوصول إلى ${resourceNames[iconNumber - 1]} بنجاح! 🎉`);
+            }, 150);
+            
+            // Here you would implement actual access logic
+            console.log(`Accessing resource ${iconNumber}: ${resourceNames[iconNumber - 1]}`);
+        }
+
+        function downloadAll() {
+            // Simulate download all with animation
+            const cards = document.querySelectorAll('.icon-card');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.transform = 'scale(1.05)';
+                    setTimeout(() => {
+                        card.style.transform = '';
+                    }, 200);
+                }, index * 100);
+            });
+            
+            setTimeout(() => {
+                alert('تم الوصول إلى جميع الموارد المجانية بنجاح! 🎊');
+            }, 1000);
+            
+            console.log('Accessing all free resources');
+        }
+
+        // Add some interactive effects
+        document.addEventListener('mousemove', (e) => {
+            const shapes = document.querySelectorAll('.floating-shape');
+            shapes.forEach((shape, index) => {
+                const speed = (index + 1) * 0.01;
+                const x = e.clientX * speed;
+                const y = e.clientY * speed;
+                shape.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        });
+
+        // Smooth scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.icon-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(50px)';
+            card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
+
